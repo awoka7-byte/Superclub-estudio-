@@ -1,0 +1,25 @@
+SUPERCLUB STUDIO 3.9.3 — LA CANTERA
+21/12/2026
+
+Actualización del catálogo a 18 rasgos, incluido Capitán.
+- Coraje es compatible con TODAS las posiciones, incluido centrocampista y posiciones híbridas.
+- Capitán vuelve al catálogo de rasgos y a la generación masiva, utilizando su identificador original.
+- Cuenta dentro del límite de 1 rasgo general y 2 de cantera. El editor manual mantiene
+  la capacidad técnica de 3 rasgos para cartas especiales.
+- Las fichas de 3.9.1 con la condición independiente Capitán pasan a tener el rasgo
+  Capitán; si ya estaba presente, no se duplica. Las fichas de 3.9.0 conservan su Capitán.
+- Líder nato y Joya de la cantera siguen descartados. Cañonazo conserva el identificador de Zapatazo.
+- Nueva generación continental D10: 23 de 90 con Canterano de corazón, dentro de los rasgos de origen.
+- No se reasignan aleatoriamente los rasgos ya existentes. No se fija una cuota de capitanes.
+- Si una antigua ficha de 3.9.1 tiene Capitán más otros 3 rasgos, se conserva para revisión
+  y aparece en la auditoría; no se elimina un rasgo de forma silenciosa.
+
+INSTALACIÓN
+Exporta primero una copia JSON de tu colección anterior. Descomprime este ZIP y sustituye los
+archivos de la instalación en el mismo sitio/origen del navegador para conservar IndexedDB.
+Recarga, comprueba 3.9.3 y el número de cartas. Si el origen cambia, usa la opción de restaurar
+la copia JSON, que sustituye la colección del editor abierto. Conserva la versión anterior
+y el JSON hasta verificar que todo funciona.
+
+Comprobadas la sintaxis de JavaScript y la lógica aislada de migración, compatibilidad y cuota.
+No se ha podido probar el arranque interactivo completo en un navegador de este entorno.
